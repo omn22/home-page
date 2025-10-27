@@ -1,3 +1,6 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { Page } from './page/page';
+export const routes: Routes = [
+   
+    { path: ' ', component: Page },
+];

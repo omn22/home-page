@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="26.544" height="26.544" viewBox="0 0 26.544 26.544">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rechteck_371" data-name="Rechteck 371" width="26.544" height="26.544" fill="#3c3c3b"/>
+    </clipPath>
+  </defs>
+  <g id="gopa_icon_time" clip-path="url(#clip-path)">
+    <path id="Pfad_271" data-name="Pfad 271" d="M13.272,0A13.272,13.272,0,1,0,26.544,13.272,13.273,13.273,0,0,0,13.272,0m1.891,14.84a1.255,1.255,0,0,1-.09.462l-.006.019a1.248,1.248,0,0,1-.276.415L9.579,20.948a1.264,1.264,0,0,1-1.787-1.787l4.844-4.844V4.929a1.264,1.264,0,1,1,2.528,0Z" fill="#3c3c3b"/>
+  </g>
+</svg>

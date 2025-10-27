@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="29.695" height="29.694" viewBox="0 0 29.695 29.694">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rechteck_373" data-name="Rechteck 373" width="29.695" height="29.694" transform="translate(0 0)" fill="#3c3c3b"/>
+    </clipPath>
+  </defs>
+  <g id="gopa_icon_insta" clip-path="url(#clip-path)">
+    <path id="Pfad_273" data-name="Pfad 273" d="M22.787,29.694H6.909A6.916,6.916,0,0,1,0,22.786V6.908A6.917,6.917,0,0,1,6.909,0H22.787a6.916,6.916,0,0,1,6.908,6.908V22.786a6.916,6.916,0,0,1-6.908,6.908M6.909,3.371A3.542,3.542,0,0,0,3.371,6.908V22.786a3.542,3.542,0,0,0,3.538,3.538H22.787a3.541,3.541,0,0,0,3.538-3.538V6.908a3.541,3.541,0,0,0-3.538-3.538Z" transform="translate(0 0)" fill="#3c3c3b"/>
+    <path id="Pfad_274" data-name="Pfad 274" d="M28.681,8.263a2.075,2.075,0,1,1-2.075-2.075,2.075,2.075,0,0,1,2.075,2.075" transform="translate(-3.86 -0.974)" fill="#3c3c3b"/>
+    <path id="Pfad_275" data-name="Pfad 275" d="M16.161,25.042a7.55,7.55,0,1,1,7.55-7.55,7.558,7.558,0,0,1-7.55,7.55m0-11.73a4.18,4.18,0,1,0,4.18,4.18,4.184,4.184,0,0,0-4.18-4.18" transform="translate(-1.355 -1.564)" fill="#3c3c3b"/>
+  </g>
+</svg>

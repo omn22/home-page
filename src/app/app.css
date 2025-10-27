@@ -1,0 +1,1219 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;   /* يمنع أي scroll أفقي */
+  width: 100%; /* تعديل: استخدام 100% أفضل من 100vw لتجنب المشاكل */
+  /* إزالة height: 100vh; من هنا ل السماح بالـ scroll */
+}
+
+.navbar {
+  background-color: #ffffff;
+  border-radius: 50px;
+  margin-left: 560px; /* سيبقى هذا للديسكتوب */
+  margin-top: 20px;
+  padding-top: 20px;
+  width: 100%;
+  padding-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 60%; /* سيبقى هذا للديسكتوب */
+  z-index: 2000000000;
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: #444 !important;
+  font-weight: 500;
+  margin-right: 0px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ff7043 !important; /* برتقالي */
+}
+
+/* Buttons on right */
+.btn-orange {
+  background-color: #ff7043;
+  color: white;
+  border-radius: 50px;
+  padding: 8px 20px;
+  border: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-orange:hover {
+  background-color: #e65100;
+}
+
+.btn-green {
+  background-color: #CBCDB9;
+  color: #007967;
+  border-radius: 50px;
+  padding: 8px 20px;
+  border: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-green:hover {
+  background-color: #689f38;
+}
+
+/* الخلفية العامة */
+.hero-section {
+   
+  width: 100%; /* تعديل: من 100vw إلى 100% */
+  min-height: 100vh; /* تعديل: استخدام min-height للسماح بالتمدد */
+  height: auto;
+  background-color: #00796b; /* أخضر أنيق */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  overflow: hidden; /* إضافة: لإخفاء العناصر الزائدة على الموبايل */
+  position: relative; /* إضافة: لضمان بقاء العناصر داخله */
+}
+
+.custom-navbar {
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+/* .hero-section مكرر، تم دمج الخصائص في الأعلى */
+
+.hero-section {
+  
+  max-width: 100%;
+  animation: fadeIn 1.5s ease-in-out;
+  z-index: 199.900;
+}
+
+/* مثال على استخدام الـ max-width والتجاوبية: */
+.logo {
+    position: relative;
+max-width: 80%;
+width: 500px !important;
+height: auto;
+z-index: 199.900;
+}
+
+.side-teeth {
+  width: 100%;
+  position: absolute;
+  left: 70%;
+  top: 150.64px;
+  width: 249px;
+  height: 201px;
+  z-index: 5000;
+}
+
+.side-logo {
+  width: 100%;
+  position: absolute;
+  left: 1000.36px;
+  top: -203.64px;
+  width: 887px;
+  height: 895px;
+  z-index: 1;
+}
+
+.side-spiegel {
+  position: absolute;
+  top: 200px;
+  left: 1050px;
+  width: 500px;
+  height: 702px;
+  z-index: 500;
+}
+
+.side-zahnb {
+  position: absolute;
+  top: -40.5433349609375px;
+  left: 20px;
+  width: 500px;
+  height: 500px;
+}
+
+
+
+
+.fixed-logo {
+  position: fixed;
+  justify-self: start;
+  padding: 20px;
+  top: 5px;
+  left: 50px;
+  width: 50px;
+  height: 50px;
+  display: block;
+  z-index: 1000000000000;
+}
+
+.fixed-logo img {
+  width: 250px;
+  height: 74px;
+  background-color: #ffffff;
+  padding: 5px;
+  border-radius: 50px;
+}
+
+.girlimag {
+  margin-top: 50px;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+}
+
+.header {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #007967;
+  font-family: normal normal normal 20px/26px Dosis;
+}
+
+.header2 {
+  position: relative;
+  color: #007967;
+  font-family: normal normal normal 20px/26px Dosis;
+}
+
+.sec2 {
+  width: 100%; /* تعديل: من 100vw إلى 100% */
+  min-height: 100vh; /* تعديل: استخدام min-height */
+  height: auto;
+  position: relative;
+  overflow: hidden; /* إضافة: لضمان عدم خروج العناصر */
+}
+
+.barid {
+  width: 295px;
+  height: 529px;
+  top: 0%;
+  left: 70%;
+  position: absolute;
+}
+
+.bg-svg2 {
+  overflow: hidden;
+  width: 100%;
+  justify-content: center;
+  max-height: 1000px;
+  object-fit: cover;
+  display: block;
+  margin-top: -210px;
+  position: absolute;
+  background-attachment: fixed;
+  z-index: -1;
+}
+
+.shapes {
+  position: relative;
+  width: 500px;
+  margin-left: 70%;
+  margin-top: -30px;
+  rotate: 1deg;
+  width: 550px;
+}
+
+.butt {
+  background-color: #ff7043;
+  color: white;
+  border-radius: 50px;
+  padding: 0;
+  font-weight: 500;
+  transition: 0.3s;
+  width: 230px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.butt .inside {
+ padding-right: 15px;
+ padding-top: 5px;
+  width: 95%;
+  height: 40px;
+  display: flex;
+ padding-right: 30px;
+  justify-content: right;
+  font-size: 17px;
+  border: 1px solid #fefefe;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.butt:hover {
+  background-color: #005a50;
+  transform: translateY(-2px);
+}
+
+.headerss {
+  position: absolute;
+  top: 70%;
+  left: 10%;
+  z-index: 1000;
+  text-align: left;
+  margin-left: 65%;
+  margin-top: -10%;
+}
+
+.head2 {
+  top: 70%;
+  left: 10%;
+  font-size: 22px;
+  font-weight: bold;
+  color: #007967;
+  z-index: 1000;
+  text-align: left;
+}
+
+.headerss p {
+  margin-top: 0px;
+  font-size: 9px;
+  font-weight: bold;
+  color: #000000;
+  z-index: 1000;
+  text-align: left;
+}
+
+.head1 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007967;
+  z-index: 1000;
+  text-align: left;
+}
+
+.sido {
+  position: absolute;
+  left: 0;
+  width: 220px;
+  height: 50px;
+  background-color: #007967;
+  border-radius: 50px;
+  align-items: center;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.sido:hover {
+  background-color: #005a50;
+}
+
+.sidbuttun {
+padding-right: 15px;
+ padding-top: 10px;
+
+ 
+  width: 200px;
+  height: 40px;
+  display: flex;
+ padding-right: 30px;
+  justify-content: right;
+  font-size: 17px;
+  border: 1px solid #fefefe;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+.ii {
+ 
+        width: 68px;
+    padding-right: 45px;
+    
+    padding-top: -20px;
+}
+
+.orangp {
+  justify-content: center;
+}
+
+.orangp p {
+  position: absolute;
+  overflow: hidden;
+  z-index: 199;
+  top: 80px;
+  left: 20%;
+  font-size: 20px;
+  font-family: var(--unnamed-font-style-normal) normal var(--unnamed-font-weight-normal) var(--unnamed-font-size-40)/var(--unnamed-line-spacing-50) var(--unnamed-font-family-dosis);
+}
+
+.orang {
+  position: relative;
+  overflow: hidden;
+  background-color: #ff7043;
+  height: 190px;
+  border-radius: 85px;
+  margin-bottom: -100px;
+  padding: 0px;
+  z-index: 100;
+}
+
+.retype {
+  overflow: hidden;
+  border-right: 0.15em solid orange;
+  white-space: nowrap;
+  animation: typing 3s steps(40, end), blink-caret 0.5s step-end infinite;
+}
+
+.third-section {
+  background-color: #007967;
+  height: 700px;
+  z-index: 1;
+}
+
+.third-section img {
+  z-index: 200;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  50% { border-color: transparent; }
+}
+
+.chat {
+  position: absolute;
+  width: 221px;
+    height: 60px;
+    display: block;
+  margin-left: 1200px; /* سيبقى هذا للديسكتوب */
+  z-index: 10000000;
+}
+.chat img {
+    width: 100%; /* إضافة: لجعل الصورة تملأ الحاوية */
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* .navbar { z-index: 1000; }  -- مكرر -- */
+
+
+/**********************************************
+ * *** إضافات التجاوب (Responsive Fixes) ***
+ **********************************************/
+
+/* شاشات اللابتوب والتابلت الكبيرة (أقل من 1200px) */
+@media (max-width: 1200px) {
+    .navbar {
+        margin-left: 320px; /* تقليل الهامش ليتناسب مع اللوجو */
+        width: calc(100% - 340px);
+    }
+
+    .side-logo, .side-spiegel {
+        /* إخفاء بعض العناصر الزخرفية لتخفيف الزحام */
+        display: none;
+    }
+
+    .chat {
+        margin-left: 0; /* إلغاء الهامش الثابت */
+        right: 40px; /* تثبيته يميناً */
+    }
+
+    .barid {
+        left: 75%;
+        width: 200px;
+        opacity: 0.7;
+    }
+    
+    .shapes {
+        margin-left: 50%;
+        width: 450px;
+    }
+
+    .headerss {
+        margin-left: 40%;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .navbar {
+        margin-left: 0;
+        margin-top: 0;
+        width: 100%;
+        border-radius: 0;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .fixed-logo {
+        display: none;
+    }
+    
+    .navbar .d-flex.gap-2 {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+        padding: 0 15px;
+    }
+    .btn-orange, .btn-green {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    /* --- قسم Hero --- */
+    .logo {
+        width: 250px;
+    }
+    .side-teeth, .side-logo, .side-spiegel, .side-zahnb {
+        display: none;
+    }
+
+    /* --- قسم "Willkommen" --- */
+    .sec2 {
+        padding-top: 80px; 
+        height: auto;
+        min-height: 0;
+    }
+    .sec2 .row {
+        flex-direction: column;
+    }
+    .girlimag {
+        width: 200px;
+        height: 200px;
+        margin: 10px auto; 
+    }
+    .text-with-bg {
+        text-align: center; 
+    }
+    
+    /* *** [!! حل مشكلة الزرار .butt !!] *** */
+    .butt {
+        margin: 20px auto; /* توسيط */
+        width: 90%;        /* جعله مرن بعرض 90% من الحاوية */
+        max-width: 200px;  /* الحفاظ على عرضه الأقصى 200px */
+    }
+    
+    .barid {
+        display: none;
+    }
+
+    /* --- [!! حل مشكلة قسم "WO KLEINE ZÄHNE" !!] --- */
+    
+    /* 1. نجهز الحاوية الرئيسية للقسم */
+    section.position-relative:has(.bg-svg2) { 
+         position: relative; /* تأكيد */
+         min-height: 500px;  /* إعطاؤه ارتفاع محدد */
+         display: flex;      /* استخدام flex لتوسيط المحتوى */
+         align-items: center;
+         justify-content: center;
+         overflow: hidden;   /* قص أي أجزاء زائدة من الصورة */
+         padding: 20px 0; /* هامش داخلي علوي وسفلي */
+    }
+
+    /* 2. نعدل صورة الخلفية .bg-svg2 */
+    .bg-svg2 {
+        position: absolute; /* جعلها خلفية مطلقة */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;       /* تملأ الحاوية بالكامل */
+        object-fit: cover;  /* تغطية المساحة بدون تشويه */
+        z-index: -1;        /* إرجاعها خلف كل شيء */
+        margin-top: 0;      /* إلغاء الهامش القديم */
+        background-attachment: scroll; /* إلغاء fixed على الموبايل */
+    }
+    
+    /* 3. إخفاء الأشكال الزائدة */
+    .shapes {
+        display: none;
+    }
+
+    /* 4. تنسيق صندوق النص .headerss */
+    .headerss {
+        position: relative; /* إعادته للوضع الطبيعي (داخل flex) */
+        z-index: 2;
+        width: 90%;
+        max-width: 500px;   /* عرض أقصى للنص */
+        padding: 30px 20px;
+        text-align: center;
+        color: white; /* لون النص أبيض */
+        
+        /* إضافة طبقة شفافة داكنة لقراءة النص */
+        background-color: rgba(0, 61, 55, 0.7); /* أخضر غامق شفاف */
+        border-radius: 15px;
+        
+        /* إلغاء كل التنسيقات القديمة للموضع */
+        top: auto;
+        left: auto;
+        margin: 0; /* التوسيط يتم عبر flex */
+    }
+    
+    /* 5. تنسيق العناوين داخل الصندوق */
+    .headerss .head1, .headerss .head2 {
+        color: white;
+    }
+    .headerss p {
+        color: #f0f0f0;
+        font-size: 14px;
+    }
+
+    /* 6. تنسيق الزر داخل الصندوق */
+    .sid {
+        position: relative;
+        display: block;
+        margin: 20px auto 0 auto;
+        float: none;
+    }
+
+    /* --- [!! حل مشكلة النص البرتقالي .retype !!] --- */
+    .orang {
+        height: auto;
+        border-radius: 40px;
+        padding: 20px 15px; /* تعديل الحشو */
+        margin-bottom: 0;
+        display: flex; /* استخدام flex لتوسيط المحتوى */
+        justify-content: center;
+        align-items: center;
+        min-height: 190px; /* الحفاظ على ارتفاع مشابه */
+    }
+    .orangp {
+         justify-content: center;
+         width: 100%; /* تأكيد العرض */
+    }
+    .orangp p { /* هذا هو .retype */
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%; 
+        font-size: 16px;
+        text-align: center;
+        padding: 10px 0; /* إضافة حشو بسيط */
+        margin: 0;
+        z-index: 199;
+        color: white; /* تأكيد اللون */
+    }
+
+    .retype {
+        white-space: normal !important;   /* [الأهم] السماح بالتفاف النص */
+        animation: none !important;       /* [الأهم] إيقاف أنيميشن الكتابة */
+        border-right: none !important;  /* إزالة الخط الوامض */
+        overflow: visible !important;   /* إظهار النص كاملاً */
+        width: 100% !important;         
+    }
+    
+    .chat {
+        position: relative;
+        display: block;
+        margin: 10px auto;
+        right: auto;
+    }
+    
+    
+    .third-section {
+        gap: 0px;
+   
+               margin-top: 40%;
+        height: auto;
+        padding-top: 20px;
+    }
+    .third-section img {
+        width: 50%;
+        height: auto;
+    }
+}
+.third-section p{
+margin-bottom: 0.5rem;
+    color: #fdfcfc;
+    font-size: 14px;
+    padding: 0 20px;
+    text-align: left;
+}
+.section-image {
+    margin-top: 10%;
+    max-width: 95%;
+    height: auto;
+    border-radius: 8px;
+}
+@media (max-width: 767px) {
+    .section-image {
+       
+        margin-top: 40px; 
+    }
+}
+.text-section {
+   
+    padding: 20px;
+    font-size: 12px;
+    color: #fdfcfc;
+}
+.zum {
+padding-right: 15px;
+ padding-top: 5px;
+  width: 95%;
+  height: 40px;
+  display: flex;
+ padding-right: 40px;
+  justify-content: right;
+  font-size: 17px;
+  border: 1px solid #fefefe;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.butt:hover {
+  background-color: #005a50;
+  transform: translateY(-2px);
+}
+.bg-svg3 {
+    display: none;
+}
+
+
+
+
+
+.instagram-section {
+    background-color: #f7f7f2;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.instagram-header {
+    color: #003d37;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+/* تنسيق البطاقة الرئيسية والحواف */
+.instagram-card {
+    border: 3px solid #f9fcfc;
+    border-radius: 17px 17px 0 0; /* حواف دائرية علوية فقط */
+    overflow: hidden; 
+    box-shadow: 0 4px 15px rgba(245, 244, 244, 0.1);
+    height: 500px;
+    width: 100%;
+    border-bottom: 0; 
+}
+
+/* رأس البطاقة */
+.instagram-card-header {
+    background-color: white;
+    color: #003d37;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-bottom: 2px solid #ccc;
+}
+.instagram-card-header i.bi-instagram {
+    color: #934157;
+}
+
+/* جسم البطاقة (الصور) */
+.instagram-image {
+    object-fit: cover;
+    width: 100%;
+    height: 900px; /* ارتفاع موحد للصور */
+}
+
+/* تنسيقات تذييل البطاقة (الفوتر) */
+.card-overlay-footer {
+    position: absolute;
+    border: none;
+    height: 100px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    display: block;
+    
+}
+
+/* الـ SVG الزخرفي في الفوتر (أقصى اليسار وصغير) */
+.decorative-svg-footer {
+    width: 300px; 
+    height: auto;
+    z-index: 2;
+    margin-top: 250%;
+    margin-left: -50px;
+    margin-right: auto;
+}
+
+/* لوجو الفوتر (أقصى اليمين وبحجم موحد) */
+.footer-icon {
+    width: 45px; 
+    height: auto;
+    z-index: 2;
+    margin-left: auto;
+}
+.decorative-svg-footer + .footer-icon {
+    margin-left: 15px; 
+}
+
+
+/* ------------------------------------------- */
+/* === تنسيقات بطاقة تقييم جوجل (الوسطى) === */
+/* ------------------------------------------- */
+
+/* خلفية Card Body تصبح خضراء صلبة */
+.google-review-card .card-body {
+    height: 400px;
+    background-color: #00796b; 
+    overflow: hidden;
+    padding: 0;
+    position: relative;
+}
+
+/* إخفاء البلوكات الملونة القديمة */
+.color-blocks {
+    display: none;
+}
+
+/* الـ SVG الزخرفي في البطاقة الوسطى */
+.decorative-svg {
+    position: relative;
+    top: 0px;
+    right: 0px;
+    width: 200px; /* حجم مناسب */
+    height: auto;
+    margin-top: -60px; 
+    margin-right: -20px;
+    z-index: 1;
+    transform: rotate(5deg);
+    opacity: 0.8;
+  
+}
+
+/* طبقة النص والتفاصيل فوق الـ SVG */
+.review-text-overlay {
+    position: relative; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.review-text-overlay > * {
+    position: relative;
+    z-index: 2;
+}
+
+.google-header {
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    z-index: 400;
+}
+
+.stars {
+    margin-bottom: 15px;
+}
+.stars i {
+    color: gold; 
+    font-size: 1.2rem;
+}
+
+.review-text {
+    position: relative;
+    font-size: 14px;
+    line-height: 1.5;
+   margin-top: -200px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.footer-icon {
+    width: 60px;
+    height: auto;
+    margin-top: 15px;
+  
+
+}
+.ii1{
+    width: 30px;
+    margin-left: 15px;
+}
+.ii3{
+    width: 30px;
+    margin-left: 15px;
+}
+
+@media (max-width: 991px) {
+    .instagram-section .row {
+        gap: 20px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .instagram-card {
+        margin-bottom: 20px;
+    }
+    
+    .google-review-card .card-body {
+        height: 350px;
+    }
+    .instagram-image {
+        height: 200px; /* تقليل ارتفاع الصورة على الموبايل */
+    }
+    .decorative-svg {
+        width: 100px; /* تصغير الـ SVG على الموبايل */
+        margin-top: -10px;
+        margin-right: -10px;
+    }
+}
+
+/* ------------------------------------- */
+/* تنسيقات التجاوب (Responsive) */
+/* ------------------------------------- */
+@media (max-width: 991px) {
+    /* ... (تنسيقاتك الموجودة) ... */
+}
+
+@media (max-width: 767px) {
+    /* ... (تنسيقاتك الموجودة) ... */
+    .google-review-card .card-body {
+        height: 350px; /* تقليل ارتفاع بطاقة التقييم قليلاً */
+    }
+    .decorative-svg {
+        width: 150px; /* تصغير الـ SVG على الموبايل */
+        top: -10px;
+        right: -10px;
+    }
+}
+
+    .headerss {
+        width: 100%;
+        max-width: none;
+        padding: 0 15px;
+        background-color: transparent !important;
+        text-align: left;
+        color: #333;
+    }
+    .headerss .head1, .headerss .head2 {
+        color: #333;
+    }
+    .headerss p {
+        color: #555;
+        margin-bottom: 10px;
+    }
+    
+    .text-and-button-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+    }
+    
+    .text-and-button-wrap p {
+        flex-grow: 1;
+        margin-bottom: 0;
+    }
+    
+    .sid {
+        margin: 0;
+        flex-shrink: 0;
+        width: 120px; 
+    }
+    .sidbuttun {
+        font-size: 14px;
+    }
+    .header {
+        font-size: 1.8rem;
+    }
+    .head1, .head2 {
+        font-size: 1.3rem;
+    }
+    .number-list {
+        display: none;
+    }
+    .logo {
+        width: 180px; 
+    }
+    
+    /* تصغير الفونت في القسم البرتقالي */
+    .orangp p {
+        font-size: 23px;
+        padding: 10px 5px; /* تقليل الحشو ليتناسب */
+    }
+    
+    /* تقليل الحشو للنص على الخلفية */
+    .headerss {
+        padding: 20px 15px;
+    }
+
+   /* ... (التنسيقات السابقة كلها تبقى كما هي) ... */
+
+/* * ---------------------------------------------------- 
+* *** التعديلات الخاصة بقائمة الأيقونات الجانبية (number-list) ***
+* ----------------------------------------------------
+*/
+
+/* 1. إزالة الإخفاء الكلي من تنسيقات الموبايل والتابلت */
+@media (max-width: 767px) {
+    /* ... (باقي تنسيقات الموبايل) ... */
+    
+    /* [الـ FIX: حذف هذا السطر إذا كان موجودًا في كودك] */
+    /* .number-list { display: none; } */
+    
+    /* 2. إعادة تنسيقها لـ Mobile (تظهر أفقياً في نهاية صفحة Hero) */
+    .hero-section {
+        /* زيادة الهامش السفلي لإعطاء مساحة للقائمة الأفقية */
+        padding-bottom: 80px; 
+    }
+    
+    
+}
+
+
+.number-list {
+ position: fixed;
+list-style: none;
+padding: 3px;
+ top: 30%;
+left: 20px; /* تثبيت أقصى الشمال */
+right: auto; /* إلغاء التثبيت من اليمين */
+font-size: 24px;
+ font-weight: bold;
+color: white;
+z-index: 10000000;
+display: block; /* لضمان الظهور على الديسكتوب */
+}
+
+.number-list li {
+     position: relative;
+display: flex;
+justify-content: center;
+ align-items: center;
+width: 50px;
+height: 50px;
+ margin-bottom: 10px; /* لتظهر فوق بعضها */
+ border-radius: 50px;
+ background-color: #fdfcfb;
+
+cursor: pointer;
+
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.number-list li img {
+width: 60%; /* تعديل: لضمان ظهور الأيقونة داخل الدائرة */
+height: 60%;
+object-fit: contain;
+}
+
+.number-list li:hover {
+background-color: #ff7043;
+}
+
+.tooltip {
+position: absolute;
+left: 60px;
+top: 50%;
+transform: translateY(-50%);
+background-color: #ff7043;
+color: white;
+ padding: 5px 10px;
+ border-radius: 15px;
+white-space: nowrap;
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.9s;
+z-index: 90000;
+}
+
+.number-list li:hover .tooltip {
+opacity: 1;
+}
+/* ------------------------------------- */
+/* تنسيقات الفوتر (التذييل) */
+/* ------------------------------------- */
+
+/* ------------------------------------- */
+/* تنسيقات الفوتر (التذييل) */
+/* ------------------------------------- */
+
+.main-footer {
+    background-color: #fcfcfc;
+    padding: 40px 0 10px 0;
+    text-align: center;
+    color: #444;
+}
+
+/* ... (باقي التنسيقات) ... */
+
+/* تنسيق حاوية الخريطة المُعدل */
+.map-container {
+    /* (التعديل الأساسي هنا) لإضافة مسافة 5% من اليمين واليسار */
+    padding-left: 5%; 
+    padding-right: 5%;
+    
+    /* عرض الخريطة الآن 90% من عرض الفوتر الكلي */
+    width: 100%; 
+    height: 300px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+/* التأكد من أن الصورة تملأ المساحة المتبقية داخل الحشو */
+.map-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ------------------------------------- */
+/* قسم الروابط وحقوق النشر السفلية */
+/* ------------------------------------- */
+.footer-bottom {
+    /* يجب تعديل هذا القسم أيضاً ليأخذ نفس المسافة إن أردت */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%; /* تم تعديل الحشو هنا أيضاً ليطابق */
+    border-top: 1px solid #eee;
+    font-size: 0.85rem;
+    color: #777;
+}
+.footer-links a {
+    color: #777;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a0522d;
+}
+
+/* زر العودة للأعلى */
+.back-to-top {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #a0522d;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+.back-to-top:hover {
+    background-color: #794029;
+}
+.decorative-svg{
+    position: relative;
+    margin-bottom: 100px;
+    width: 350px;
+    margin-left: 250px;
+}
+
+/* ... (باقي التنسيقات الأخرى) ... */
+
+/* ------------------------------------- */
+/* تنسيقات التجاوب (Responsive) */
+/* ------------------------------------- */
+@media (max-width: 768px) {
+    /* يجب تعديل التجاوب أيضاً لزيادة المسافة الجانبية */
+    .map-container {
+        padding-left: 15px; /* مسافة أصغر على الموبايل */
+        padding-right: 15px;
+    }
+    
+    .footer-bottom {
+        /* هنا استخدمنا 15px حشو جانبي للموبايل */
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .copyright {
+        order: 4; /* جعل حقوق النشر في النهاية */
+        text-align: center;
+        width: 100%;
+    }
+    
+    .back-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 1000;
+    }
+    /* ... (باقي تنسيقات الموبايل) ... */
+}
+/* ... (كود CSS الموجود لديك) ... */
+
+/* ------------------------------------- */
+/* تعديلات خاصة بالسلايدر والتجاوب */
+/* ------------------------------------- */
+
+/* 1. تنسيق الأسهم (للموبايل فقط) */
+.carousel-control-prev, .carousel-control-next {
+    width: 10%;
+    opacity: 0.8; 
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-image: none;
+    font-size: 2rem;
+    color: #a0522d; /* لون ترابي واضح */
+}
+.carousel-control-prev-icon::before { content: '‹'; }
+.carousel-control-next-icon::before { content: '›'; }
+
+/* 2. قاعدة الديسكتوب: عرض كل البطاقات وإخفاء السلايدر */
+@media (min-width: 992px) { /* Laptops and larger */
+    
+    /* عرض جميع العناصر داخل الـ carousel-inner */
+    #cardsCarousel .carousel-inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px; /* مسافة بين البطاقات */
+    }
+    
+    /* جعل كل بطاقة تأخذ مكانها الطبيعي في الـ Flex Layout */
+    #cardsCarousel .carousel-item {
+        display: block !important;
+        opacity: 1; /* التأكد من أن جميعها مرئية */
+        position: static;
+        width: 100%;
+        margin-right: 0;
+    }
+    
+    /* إخفاء أزرار التحكم بالكامل على الديسكتوب */
+    .carousel-control-prev, 
+    .carousel-control-next {
+        display: none;
+    }
+    
+    /* إجبار الصف على التمدد أفقياً */
+    #cardsCarousel .carousel-item .row {
+        flex-wrap: nowrap;
+        display: flex;
+        width: 100%;
+    }
+    
+    /* ضمان أن كل بطاقة تأخذ ثلث العرض */
+    #cardsCarousel .carousel-item .col-lg-4 {
+        flex: 0 0 calc(33.333% - 13.333px); /* 1/3 العرض مع مراعاة الـ gap: 20px */
+        max-width: calc(33.333% - 13.333px);
+    }
+}
+
+/* 3. ملاحظة للموبايل: العودة للسلايدر */
+@media (max-width: 991px) {
+    /* على الموبايل، نضمن أن item واحد فقط يظهر في المرة الواحدة */
+    #cardsCarousel .carousel-inner {
+        display: block; 
+    }
+}
